@@ -1,12 +1,146 @@
 {
   "product": "Pokémon Pokopia Nintendo Switch 2",
-  "checked_at": "2026-11-30T08:43:17.410665+00:00",
-  "offers": [],
-  "best_price": null,
-  "physical_best": null,
+  "checked_at": "2026-12-01T09:36:25.774987+00:00",
+  "offers": [
+    {
+      "title": "Pokemon Pokopia",
+      "price": 67.45,
+      "currency": "EUR",
+      "merchant": "Coolshop.de",
+      "url": "https://www.coolshop.de/produkt/pokemon-pokopia/23TB5G/?srsltid=AYCX9vL9Sk6jCiCenfrAAIoyji6Q_dAW7YkCG1s2GSrwm6iUuin9HWC0WR4",
+      "type": "physical",
+      "delivery": "+ 1,95 €",
+      "item_price": 65.5,
+      "total_price": 67.45
+    },
+    {
+      "title": "Pokémon Pokopia",
+      "price": 77.95,
+      "currency": "EUR",
+      "merchant": "yachew.com",
+      "url": "https://www.yachew.com/de-de/products/pokemon-pokopia?variant=57440534724990&country=DE&currency=EUR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKgctWEOSSGvp6Uyc7_u5ZUZ_wNTMdNXB98SGWYTXH2s-71ssp0mgw",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 77.95,
+      "total_price": 77.95
+    },
+    {
+      "title": "Nintendo Switch 2 Pokémon Pokopia Nl Mehrfarbig",
+      "price": 77.98,
+      "currency": "EUR",
+      "merchant": "Techinn.com",
+      "url": "https://www.tradeinn.com/techinn/de/nintendo-switch-2-pokemon-pokopia-nl/143713657/p?utm_source=google_products&utm_medium=merchant&id_producte=154029864&country=de&srsltid=AYCX9vISUSgFLfBer4K2XYNVmc3V36t7_py7VFvoLWhteLzPUVlA0clIrww",
+      "type": "physical",
+      "delivery": "+ 3,99 €",
+      "item_price": 73.99,
+      "total_price": 77.98
+    },
+    {
+      "title": "Nintendo 4255839760373 Pokémon Pokopia Spiel",
+      "price": 100.85,
+      "currency": "EUR",
+      "merchant": "eBay - price-guard",
+      "url": "https://www.ebay.de/itm/198791782011?chn=ps&_ul=DE&mkevt=1&mkcid=28&google_free_listing_action=view_item",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 100.85,
+      "total_price": 100.85
+    },
+    {
+      "title": "Nintendo Pokémon Pokopia Spiel",
+      "price": 109.85,
+      "currency": "EUR",
+      "merchant": "OTTO",
+      "url": "https://www.otto.de/p/pokemon-pokopia-spiel-S0ELR0AI/?variationId=S5GGG65MXTLK&utm_source=ogs",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 109.85,
+      "total_price": 109.85
+    },
+    {
+      "title": "Nintendo Switch 2 + Pokémon Pokopia",
+      "price": 539.99,
+      "currency": "EUR",
+      "merchant": "Nintendo Store",
+      "url": "https://store.nintendo.com/de-de/nintendo-switch-2-pokemon-pokopia-000000000010020008?srsltid=AYCX9vIw1_Lc5XaOIW3Kfv_ZVKs3sN0TgqN2xVVJjQ1hxZpgvRNJZcRcZ6c",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 539.99,
+      "total_price": 539.99
+    }
+  ],
+  "best_price": 67.45,
+  "physical_best": 67.45,
   "digital_best": null,
   "unknown_best": null,
-  "physical_offers": [],
+  "physical_offers": [
+    {
+      "title": "Pokemon Pokopia",
+      "price": 67.45,
+      "currency": "EUR",
+      "merchant": "Coolshop.de",
+      "url": "https://www.coolshop.de/produkt/pokemon-pokopia/23TB5G/?srsltid=AYCX9vL9Sk6jCiCenfrAAIoyji6Q_dAW7YkCG1s2GSrwm6iUuin9HWC0WR4",
+      "type": "physical",
+      "delivery": "+ 1,95 €",
+      "item_price": 65.5,
+      "total_price": 67.45
+    },
+    {
+      "title": "Pokémon Pokopia",
+      "price": 77.95,
+      "currency": "EUR",
+      "merchant": "yachew.com",
+      "url": "https://www.yachew.com/de-de/products/pokemon-pokopia?variant=57440534724990&country=DE&currency=EUR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&srsltid=AYCX9vKgctWEOSSGvp6Uyc7_u5ZUZ_wNTMdNXB98SGWYTXH2s-71ssp0mgw",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 77.95,
+      "total_price": 77.95
+    },
+    {
+      "title": "Nintendo Switch 2 Pokémon Pokopia Nl Mehrfarbig",
+      "price": 77.98,
+      "currency": "EUR",
+      "merchant": "Techinn.com",
+      "url": "https://www.tradeinn.com/techinn/de/nintendo-switch-2-pokemon-pokopia-nl/143713657/p?utm_source=google_products&utm_medium=merchant&id_producte=154029864&country=de&srsltid=AYCX9vISUSgFLfBer4K2XYNVmc3V36t7_py7VFvoLWhteLzPUVlA0clIrww",
+      "type": "physical",
+      "delivery": "+ 3,99 €",
+      "item_price": 73.99,
+      "total_price": 77.98
+    },
+    {
+      "title": "Nintendo 4255839760373 Pokémon Pokopia Spiel",
+      "price": 100.85,
+      "currency": "EUR",
+      "merchant": "eBay - price-guard",
+      "url": "https://www.ebay.de/itm/198791782011?chn=ps&_ul=DE&mkevt=1&mkcid=28&google_free_listing_action=view_item",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 100.85,
+      "total_price": 100.85
+    },
+    {
+      "title": "Nintendo Pokémon Pokopia Spiel",
+      "price": 109.85,
+      "currency": "EUR",
+      "merchant": "OTTO",
+      "url": "https://www.otto.de/p/pokemon-pokopia-spiel-S0ELR0AI/?variationId=S5GGG65MXTLK&utm_source=ogs",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 109.85,
+      "total_price": 109.85
+    },
+    {
+      "title": "Nintendo Switch 2 + Pokémon Pokopia",
+      "price": 539.99,
+      "currency": "EUR",
+      "merchant": "Nintendo Store",
+      "url": "https://store.nintendo.com/de-de/nintendo-switch-2-pokemon-pokopia-000000000010020008?srsltid=AYCX9vIw1_Lc5XaOIW3Kfv_ZVKs3sN0TgqN2xVVJjQ1hxZpgvRNJZcRcZ6c",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 539.99,
+      "total_price": 539.99
+    }
+  ],
   "digital_offers": [],
   "unknown_offers": []
 }
