@@ -1,12 +1,146 @@
 {
   "product": "Pokémon Pokopia Nintendo Switch 2",
-  "checked_at": "2026-12-09T09:04:42.908582+00:00",
-  "offers": [],
-  "best_price": null,
-  "physical_best": null,
+  "checked_at": "2026-12-10T09:09:58.671191+00:00",
+  "offers": [
+    {
+      "title": "SW2 Pokémon Pokopia - [Nintendo Switch 2]",
+      "price": 69.99,
+      "currency": "EUR",
+      "merchant": "MediaMarkt DE",
+      "url": "https://www.mediamarkt.de/de/product/_sw2-pokemon-pokopia-nintendo-switch-2-3042133.html?utm_source=google&utm_medium=v2-seo-sho&srsltid=AYCX9vKcnf0Fk7eLV5QwWql9k_42QkzQ6R1ejgmi_LgbWxe348U-Ms24C_w",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 69.99,
+      "total_price": 69.99
+    },
+    {
+      "title": "SW2 Pokémon Pokopia - [Nintendo Switch 2]",
+      "price": 69.99,
+      "currency": "EUR",
+      "merchant": "saturn.de",
+      "url": "https://www.saturn.de/de/product/_sw2-pokemon-pokopia-nintendo-switch-2-3042133.html?utm_source=google&utm_medium=seo-product%20feed&srsltid=AYCX9vKEchV-qxIN0s3dEgvfTs_0gc3TRLl0dsoxZV1TF_e8vdRhDdp_7iQ",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 69.99,
+      "total_price": 69.99
+    },
+    {
+      "title": "Pokémon Pokopia - Nintendo Switch 2 - Simulation - Pegi 3 - Spiele",
+      "price": 73.89,
+      "currency": "EUR",
+      "merchant": "Proshop.de",
+      "url": "https://www.proshop.de/Spiele/Pokmon-Pokopia-Nintendo-Switch-2-Simulation-PEGI-3/3423676?utm_source=google&utm_medium=cpc&utm_campaign=searchengine&srsltid=AYCX9vKTq7VQTTgytS31MH_nwiKrpcg_8sEp27FW8GU9NC8VzSWknutDHvQ",
+      "type": "physical",
+      "delivery": "+ 3,99 €",
+      "item_price": 69.9,
+      "total_price": 73.89
+    },
+    {
+      "title": "Nintendo Pokemon Pokopia - NS2",
+      "price": 76.99,
+      "currency": "EUR",
+      "merchant": "Sportsdirect.de",
+      "url": "https://www.sportsdirect.de/nintendo-pokemon-pokopia-758743?srsltid=AYCX9vLihRppfJP6hig8N11vj3fW5Yvwewh1TW4-d5_m6MyGzRlLH5oi_w8#colcode=75874369",
+      "type": "physical",
+      "delivery": "+ 6,99 €",
+      "item_price": 70.0,
+      "total_price": 76.99
+    },
+    {
+      "title": "Pokemon Pokopia Juego Para Consola Nintendo Switch 2 Pal Es",
+      "price": 85.64,
+      "currency": "EUR",
+      "merchant": "eBay - arreglatelo",
+      "url": "https://www.ebay.de/itm/336641186437?chn=ps&_ul=DE&mkevt=1&mkcid=28&google_free_listing_action=view_item",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 85.64,
+      "total_price": 85.64
+    },
+    {
+      "title": "Nintendo Games Switch2 Pokémon Pokopia Mehrfarbig Mehrfarbig One Size",
+      "price": 99.64,
+      "currency": "EUR",
+      "merchant": "Kaufland.de - NetworkTechnologies",
+      "url": "https://www.kaufland.de/product/556253481/?utm_source=shopping&utm_medium=non-paid&utm_campaign=pricecomparison&id_unit=393259224915",
+      "type": "physical",
+      "delivery": "+ 3,99 €",
+      "item_price": 95.65,
+      "total_price": 99.64
+    }
+  ],
+  "best_price": 69.99,
+  "physical_best": 69.99,
   "digital_best": null,
   "unknown_best": null,
-  "physical_offers": [],
+  "physical_offers": [
+    {
+      "title": "SW2 Pokémon Pokopia - [Nintendo Switch 2]",
+      "price": 69.99,
+      "currency": "EUR",
+      "merchant": "MediaMarkt DE",
+      "url": "https://www.mediamarkt.de/de/product/_sw2-pokemon-pokopia-nintendo-switch-2-3042133.html?utm_source=google&utm_medium=v2-seo-sho&srsltid=AYCX9vKcnf0Fk7eLV5QwWql9k_42QkzQ6R1ejgmi_LgbWxe348U-Ms24C_w",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 69.99,
+      "total_price": 69.99
+    },
+    {
+      "title": "SW2 Pokémon Pokopia - [Nintendo Switch 2]",
+      "price": 69.99,
+      "currency": "EUR",
+      "merchant": "saturn.de",
+      "url": "https://www.saturn.de/de/product/_sw2-pokemon-pokopia-nintendo-switch-2-3042133.html?utm_source=google&utm_medium=seo-product%20feed&srsltid=AYCX9vKEchV-qxIN0s3dEgvfTs_0gc3TRLl0dsoxZV1TF_e8vdRhDdp_7iQ",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 69.99,
+      "total_price": 69.99
+    },
+    {
+      "title": "Pokémon Pokopia - Nintendo Switch 2 - Simulation - Pegi 3 - Spiele",
+      "price": 73.89,
+      "currency": "EUR",
+      "merchant": "Proshop.de",
+      "url": "https://www.proshop.de/Spiele/Pokmon-Pokopia-Nintendo-Switch-2-Simulation-PEGI-3/3423676?utm_source=google&utm_medium=cpc&utm_campaign=searchengine&srsltid=AYCX9vKTq7VQTTgytS31MH_nwiKrpcg_8sEp27FW8GU9NC8VzSWknutDHvQ",
+      "type": "physical",
+      "delivery": "+ 3,99 €",
+      "item_price": 69.9,
+      "total_price": 73.89
+    },
+    {
+      "title": "Nintendo Pokemon Pokopia - NS2",
+      "price": 76.99,
+      "currency": "EUR",
+      "merchant": "Sportsdirect.de",
+      "url": "https://www.sportsdirect.de/nintendo-pokemon-pokopia-758743?srsltid=AYCX9vLihRppfJP6hig8N11vj3fW5Yvwewh1TW4-d5_m6MyGzRlLH5oi_w8#colcode=75874369",
+      "type": "physical",
+      "delivery": "+ 6,99 €",
+      "item_price": 70.0,
+      "total_price": 76.99
+    },
+    {
+      "title": "Pokemon Pokopia Juego Para Consola Nintendo Switch 2 Pal Es",
+      "price": 85.64,
+      "currency": "EUR",
+      "merchant": "eBay - arreglatelo",
+      "url": "https://www.ebay.de/itm/336641186437?chn=ps&_ul=DE&mkevt=1&mkcid=28&google_free_listing_action=view_item",
+      "type": "physical",
+      "delivery": "Kostenlos",
+      "item_price": 85.64,
+      "total_price": 85.64
+    },
+    {
+      "title": "Nintendo Games Switch2 Pokémon Pokopia Mehrfarbig Mehrfarbig One Size",
+      "price": 99.64,
+      "currency": "EUR",
+      "merchant": "Kaufland.de - NetworkTechnologies",
+      "url": "https://www.kaufland.de/product/556253481/?utm_source=shopping&utm_medium=non-paid&utm_campaign=pricecomparison&id_unit=393259224915",
+      "type": "physical",
+      "delivery": "+ 3,99 €",
+      "item_price": 95.65,
+      "total_price": 99.64
+    }
+  ],
   "digital_offers": [],
   "unknown_offers": []
 }
