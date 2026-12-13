@@ -1,17 +1,28 @@
 {
   "product": "Pokémon Pokopia Nintendo Switch 2",
-  "checked_at": "2026-12-12T08:47:07.075809+00:00",
+  "checked_at": "2026-12-13T08:57:23.536810+00:00",
   "offers": [
     {
-      "title": "Pokémon Pokopia + wiederverwendbarer Becher",
-      "price": 75.98,
+      "title": "Pokémon Pokopia - Switch 2 [EU Version]",
+      "price": 64.85,
       "currency": "EUR",
-      "merchant": "Nintendo Store",
-      "url": "https://store.nintendo.com/de-de/pokemon-pokopia-wiederverwendbarer-becher-B00989?srsltid=AYCX9vJFU3ZFlIylCeSnizofCVfFTWDD1W6C2x_rUTrlszXHUS2MVuL-jm0",
+      "merchant": "netgames.de",
+      "url": "https://netgames.de/nintendo-switch-2/switch-2-spiele/aufbausimulation-2157/pokemon-pokopia-switch-2.html?refID=Google&mtm_campaign=Google&srsltid=AYCX9vLPTak3JRju3MMvwFrRHOnOoKXW_PcgdyHgvI3XEemmZY634x0xYuc",
       "type": "physical",
-      "delivery": "+ 5,99 €",
-      "item_price": 69.99,
-      "total_price": 75.98
+      "delivery": "+ 4,90 €",
+      "item_price": 59.95,
+      "total_price": 64.85
+    },
+    {
+      "title": "Pokemon Pokopia (Key Card) Nintendo Switch 2-Spiel",
+      "price": 74.98,
+      "currency": "EUR",
+      "merchant": "expert.de",
+      "url": "https://www.expert.de/shop/unsere-produkte/gaming-freizeit/nintendo/nintendo-switch-2-spiele/13151013606-pokemon-pokopia-key-card-nintendo-switch-2-spiel.html?adword=zentrale_tgads%2Fmain%2F13151013606-pokemon-pokopia-key-card-nintendo-switch-2-spiel&campaignid",
+      "type": "physical",
+      "delivery": "+ 6,99 €",
+      "item_price": 67.99,
+      "total_price": 74.98
     },
     {
       "title": "Nintendo 4255839760373 Pokémon Pokopia Spiel",
@@ -34,34 +45,34 @@
       "delivery": "Kostenlos",
       "item_price": 104.85,
       "total_price": 104.85
-    },
-    {
-      "title": "Nintendo Switch 2 + Pokemon Pokopia",
-      "price": 810.65,
-      "currency": "EUR",
-      "merchant": "Agartha Company s.r.o.",
-      "url": "https://www.daycomp.eu/de/spielkonsole/121996-nintendo-switch-2-pokemon-pokopia-0045496337445.html?srsltid=AYCX9vKbc1fd79WDXN0vZ0_iCh0elK9vNwy3vtPfecx39OL0tKmktyjX4l4",
-      "type": "physical",
-      "delivery": "+ 8,65 €",
-      "item_price": 802.0,
-      "total_price": 810.65
     }
   ],
-  "best_price": 75.98,
-  "physical_best": 75.98,
+  "best_price": 64.85,
+  "physical_best": 64.85,
   "digital_best": null,
   "unknown_best": null,
   "physical_offers": [
     {
-      "title": "Pokémon Pokopia + wiederverwendbarer Becher",
-      "price": 75.98,
+      "title": "Pokémon Pokopia - Switch 2 [EU Version]",
+      "price": 64.85,
       "currency": "EUR",
-      "merchant": "Nintendo Store",
-      "url": "https://store.nintendo.com/de-de/pokemon-pokopia-wiederverwendbarer-becher-B00989?srsltid=AYCX9vJFU3ZFlIylCeSnizofCVfFTWDD1W6C2x_rUTrlszXHUS2MVuL-jm0",
+      "merchant": "netgames.de",
+      "url": "https://netgames.de/nintendo-switch-2/switch-2-spiele/aufbausimulation-2157/pokemon-pokopia-switch-2.html?refID=Google&mtm_campaign=Google&srsltid=AYCX9vLPTak3JRju3MMvwFrRHOnOoKXW_PcgdyHgvI3XEemmZY634x0xYuc",
       "type": "physical",
-      "delivery": "+ 5,99 €",
-      "item_price": 69.99,
-      "total_price": 75.98
+      "delivery": "+ 4,90 €",
+      "item_price": 59.95,
+      "total_price": 64.85
+    },
+    {
+      "title": "Pokemon Pokopia (Key Card) Nintendo Switch 2-Spiel",
+      "price": 74.98,
+      "currency": "EUR",
+      "merchant": "expert.de",
+      "url": "https://www.expert.de/shop/unsere-produkte/gaming-freizeit/nintendo/nintendo-switch-2-spiele/13151013606-pokemon-pokopia-key-card-nintendo-switch-2-spiel.html?adword=zentrale_tgads%2Fmain%2F13151013606-pokemon-pokopia-key-card-nintendo-switch-2-spiel&campaignid",
+      "type": "physical",
+      "delivery": "+ 6,99 €",
+      "item_price": 67.99,
+      "total_price": 74.98
     },
     {
       "title": "Nintendo 4255839760373 Pokémon Pokopia Spiel",
@@ -84,17 +95,6 @@
       "delivery": "Kostenlos",
       "item_price": 104.85,
       "total_price": 104.85
-    },
-    {
-      "title": "Nintendo Switch 2 + Pokemon Pokopia",
-      "price": 810.65,
-      "currency": "EUR",
-      "merchant": "Agartha Company s.r.o.",
-      "url": "https://www.daycomp.eu/de/spielkonsole/121996-nintendo-switch-2-pokemon-pokopia-0045496337445.html?srsltid=AYCX9vKbc1fd79WDXN0vZ0_iCh0elK9vNwy3vtPfecx39OL0tKmktyjX4l4",
-      "type": "physical",
-      "delivery": "+ 8,65 €",
-      "item_price": 802.0,
-      "total_price": 810.65
     }
   ],
   "digital_offers": [],
